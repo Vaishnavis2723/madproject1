@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Modern Blue & Pink Palette -->
+    <color name="primary_blue">#448AFF</color>
+    <color name="primary_pink">#FF4081</color>
+    <color name="soft_pink">#FCE4EC</color>
+    <color name="soft_blue">#E3F2FD</color>
+    
+    <color name="primary_blue_dark">#2962FF</color>
+    
+    <color name="gradient_start">#448AFF</color>
+    <color name="gradient_end">#FF4081</color>
+    
+    <!-- Modern UI Colors -->
+    <color name="modern_primary">#1F1F1F</color>
+    <color name="modern_secondary">#6B6B6B</color>
+    <color name="modern_tertiary">#9AA0A6</color>
+    
+    <!-- Status Colors -->
+    <color name="status_assigned">#4A90E2</color>
+    <color name="status_completed">#34A853</color>
+    <color name="status_pending">#FBBC05</color>
+    
+    <color name="success_green">#4CAF50</color>
+    <color name="pending_orange">#FF9800</color>
+    
+    <color name="text_grey">#757575</color>
+    <color name="text_black">#212121</color>
+    
+    <color name="card_background">#FFFFFF</color>
+    <color name="background_grey">#F8F9FA</color>
+</resources>

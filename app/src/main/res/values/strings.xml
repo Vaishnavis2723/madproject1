@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">madproject</string>
+    <string name="active_wishes_count">Active Wishes: %1$d</string>
+</resources>
